@@ -643,3 +643,19 @@ transition-duration: .01ms !important;
   visibility: visible;
   pointer-events: auto;
   }
+.visitor-box {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 15px 30px;
+    margin-top: 25px;
+    background: #181b1f;
+    border: 1px solid #555d65;
+    border-radius: 15px;
+    color: #ccc;
+}
+
+.visitor-box strong {
+    font-size: 28px;
+    color: white;
+      }
